@@ -1,4 +1,9 @@
 ## Hi there 👋
+### DevOps Engineering Portfolio
+
+DevOps Engineering student at JENSEN Yrkeshögskola (Malmö), focused on Linux, infrastructure, containerization, CI/CD pipelines and automation. This repository hub documents my hands-on projects and course progress.
+
+👉 **[Explore all DevOps repositories →](https://github.com/OleksandrMekhed?tab=repositories)**
 
 <!--
 **OleksandrMekhed/OleksandrMekhed** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
